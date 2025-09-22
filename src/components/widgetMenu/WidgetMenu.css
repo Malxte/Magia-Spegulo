@@ -1,0 +1,35 @@
+#widget-menu-button {
+    background-color: rgba(0, 0, 0, 0.2);
+    border: 1px solid var(--secondary-bg);
+    color: #FFFFFF;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Roboto Mono', monospace;
+}
+
+#widget-menu-options {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0 0;
+    background-color: rgba(0, 0, 0, 0.8);
+    border-radius: 5px;
+    border: 1px solid var(--secondary-bg);
+    width: 200px;
+}
+
+#widget-menu-options li {
+    padding: 10px 20px;
+    cursor: pointer;
+    color: #FFFFFF;
+    text-shadow: 0 0 5px var(--accent-blue), 0 0 10px var(--accent-blue);
+}
+
+#widget-menu-options li:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.hidden {
+    display: none;
+}

@@ -1,0 +1,47 @@
+.bitcoin-widget {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.bitcoin-widget h3 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 1.1em;
+  color: #ccc;
+  font-weight: 500;
+}
+
+.bitcoin-widget .price {
+  font-size: 2.2em;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 8px;
+  line-height: 1.2;
+}
+
+.bitcoin-widget .change {
+  font-size: 1.1em;
+  font-weight: 500;
+}
+
+.bitcoin-widget .change-positive {
+  color: #4caf50; /* Green */
+}
+
+.bitcoin-widget .change-negative {
+  color: #f44336; /* Red */
+}
+
+.bitcoin-widget .error {
+  color: #ffa726; /* Orange */
+  font-size: 0.9em;
+  max-width: 100%;
+  word-wrap: break-word;
+}

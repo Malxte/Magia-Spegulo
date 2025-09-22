@@ -1,0 +1,43 @@
+:root {
+  font-family: Inter, Avenir, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+
+  color: #f6f6f6;
+  background-color: #2f2f2f;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+}
+
+body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.app-container {
+  width: 100%;
+  height: 100%;
+}
+
+/* The canvas where widgets are rendered */
+.widget-canvas {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+/* Move the menu to the top left corner */
+#widget-menu {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 1000;
+}
