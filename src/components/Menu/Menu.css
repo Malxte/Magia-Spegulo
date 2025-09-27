@@ -1,0 +1,12 @@
+.menu-widget {
+  width: 100%;
+  height: 100%;
+  text-align: center;
+}
+.backend-msg {
+  background-color: #444;
+  padding: 8px;
+  border-radius: 4px;
+  font-family: monospace;
+  word-wrap: break-word;
+}

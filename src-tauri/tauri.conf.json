@@ -21,6 +21,11 @@
       "csp": null
     }
   },
+  "plugins": {
+    "sql": {
+      "sqlite": true
+    }
+  },
   "bundle": {
     "active": true,
     "targets": "all",

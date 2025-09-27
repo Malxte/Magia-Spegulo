@@ -9,7 +9,8 @@ interface WidgetWrapperProps {
   initialHeight: number;
   initialX: number;
   initialY: number;
-  onClose: () => void; // Add this line
+  onClose: () => void;
+  onUpdate: (newProps: { x: number; y: number; width: number; height: number }) => void;
 }
 
 const WidgetWrapper: React.FC<WidgetWrapperProps> = ({
@@ -19,7 +20,8 @@ const WidgetWrapper: React.FC<WidgetWrapperProps> = ({
   initialHeight,
   initialX,
   initialY,
-  onClose, // Add this line
+  onClose,
+  onUpdate,
 }) => {
   return (
     <Rnd
@@ -34,6 +36,17 @@ const WidgetWrapper: React.FC<WidgetWrapperProps> = ({
       dragHandleClassName="widget-header"
       cancel=".widget-close-button" // Prevent dragging on the close button
       className="widget-wrapper"
+      onDragStop={(e, d) => {
+        onUpdate({ x: d.x, y: d.y, width: initialWidth, height: initialHeight });
+      }}
+      onResizeStop={(e, direction, ref, delta, position) => {
+        onUpdate({
+          x: position.x,
+          y: position.y,
+          width: parseInt(ref.style.width, 10),
+          height: parseInt(ref.style.height, 10),
+        });
+      }}
     >
       <div className="widget-header">
         <span className="widget-title">{title}</span>

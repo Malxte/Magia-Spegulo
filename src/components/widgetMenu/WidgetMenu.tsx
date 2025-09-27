@@ -17,7 +17,7 @@ const WidgetMenu: React.FC<WidgetMenuProps> = ({ onWidgetSelect }) => {
 
     for (const path in components) {
       // Exclude wrapper and menu components from the list
-      if (!path.includes('widgetMenu') && !path.includes('WidgetWrapper')) {
+      if (!path.includes('widgetMenu') && !path.includes('WidgetWrapper') && !path.includes('Login')) {
         // Extract a clean name, e.g., "news", "bitcoin"
         const nameMatch = path.match(/\/src\/components\/(.*?)\/\1\.tsx/);
         if (nameMatch && nameMatch[1]) {
